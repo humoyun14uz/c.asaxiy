@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+	<meta charset="UTF-8">
+	<title>Savat - Asaxiy</title>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+	<link rel="stylesheet" href="ASAXIY/css/style.css">
+	<!-- <link rel="stylesheet" href="ASAXIY/css/cart.css">  -->
+</head>
+
+<body>
+
+	<div class="container mt-4">
+		<h1 class="mb-4">Savat</h1>
+
+		<div id="cart-empty" class="text-center py-5" style="display: none;">
+			<i class="fas fa-shopping-cart fa-5x text-muted mb-3"></i>
+			<h3>Savat bo‘sh</h3>
+			<p class="text-muted">Hali hech narsa qo‘shilmagan</p>
+			<a href="index.html" class="btn btn-primary btn-lg">Do‘konga qaytish</a>
+		</div>
+
+		<div id="cart-grid" class="row g-4"></div>
+
+		<div id="cart-summary" class="mt-5 p-4 bg-white rounded-3 shadow-sm" style="display: none;">
+			<div class="d-flex justify-content-between align-items-center fs-4 mb-4">
+				<strong>Jami summa:</strong>
+				<strong id="cart-total" class="text-primary">0 сум</strong>
+			</div>
+
+			<div class="d-grid gap-3">
+				<button onclick="checkout()" class="btn btn-primary btn-lg py-3">
+					<i class="fas fa-credit-card"></i> Rasmiylashtirish
+				</button>
+				<button onclick="goToShop()" class="btn btn-outline-secondary btn-lg py-3">
+					Do‘konga qaytish
+				</button>
+			</div>
+		</div>
+	</div>
+
+	<script src="/ASAXIY/js/cart.js">
+		
+	</script>
+</body>
+
+</html>

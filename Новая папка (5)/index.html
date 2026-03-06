@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="rus">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Asaxiy</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+    integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <link rel="stylesheet" href="ASAXIY/css/style.css">
+</head>
+
+<body>
+  <header class="main-header">
+    <div class="container">
+      <div class="header-top">
+        <a href="#" class="logo">
+          <img src="https://asaxiy.uz/custom-assets/images/logos/asaxiy-logo.svg" alt="Asaxiy">
+        </a>
+        <div class="category-btn-wrap" id="catWrap">
+          <button class="category-btn" id="catBtn">
+            <div class="hamburger">
+              <span class="line"></span>
+              <span class="line"></span>
+              <span class="line"></span>
+            </div>
+            Категории
+          </button>
+
+          <div class="mega-menu" id="megaMenu">
+
+            <div class="mega-left">
+              <div class="cat-item active" data-cat="phones">
+                <span class="cat-icon"><i class="fa-solid fa-mobile"></i></span> Telefonlar va gadjetlar
+                <i class="fas fa-chevron-right arrow"></i>
+              </div>
+              <div class="cat-item" data-cat="laptops">
+                <span class="cat-icon"><i class="fa-solid fa-laptop"></i></span> Kompyuter texnikasi <i
+                  class="fas fa-chevron-right arrow"></i>
+              </div>
+              <div class="cat-item" data-cat="home">
+                <span class="cat-icon"><i class="fa-solid fa-house"></i></span> Maishiy texnika <i
+                  class="fas fa-chevron-right arrow"></i>
+              </div>
+              <div class="cat-item" data-cat="tv">
+                <span class="cat-icon"><i class="fa-solid fa-tv"></i></span> Televizorlar <i
+                  class="fas fa-chevron-right arrow"></i>
+              </div>
+              <div class="cat-item" data-cat="books">
+                <span class="cat-icon"><i class="fa-solid fa-book"></i></span> Kitoblar <i
+                  class="fas fa-chevron-right arrow"></i>
+              </div>
+              <div class="cat-item" data-cat="games">
+                <span class="cat-icon"><i class="fa-solid fa-gamepad"></i></span> O'yinchilar uchun <i
+                  class="fas fa-chevron-right arrow"></i>
+              </div>
+              <div class="cat-item" data-cat="beauty">
+                <span class="cat-icon">💄</span> Go'zallik va sog'liq <i class="fas fa-chevron-right arrow"></i>
+              </div>
+              <div class="cat-item" data-cat="sport">
+                <span class="cat-icon"><i class="fa-solid fa-futbol"></i></span> Sport va dam olish <i
+                  class="fas fa-chevron-right arrow"></i>
+              </div>
+              <div class="cat-item" data-cat="clothes">
+                <span class="cat-icon">👗</span> Kiyim va aksessuarlar <i class="fas fa-chevron-right arrow"></i>
+              </div>
+              <div class="cat-item" data-cat="auto">
+                <span class="cat-icon"><i class="fa-solid fa-car"></i></span> Avtotovarlar <i
+                  class="fas fa-chevron-right arrow"></i>
+              </div>
+              <div class="cat-item" data-cat="furniture">
+                <span class="cat-icon"><i class="fa-solid fa-couch"></i></span> Mebel <i
+                  class="fas fa-chevron-right arrow"></i>
+              </div>
+            </div>
+
+            <div class="mega-right">
+
+              <div class="sub-panel active" id="sub-phones">
+                <h4><i class="fa-solid fa-mobile"></i> Telefonlar va gadjetlar</h4>
+                <div class="sub-links">
+                  <a href="#">Smartfonlar</a>
+                  <a href="#">Planshetlar</a>
+                  <a href="#">Smartsoatlar</a>
+                  <a href="#">Quloqchinlar</a>
+                  <a href="#">Zaryadlovchilar</a>
+                  <a href="#">Chexollar</a>
+                  <a href="#">Power bank</a>
+                  <a href="#">Bluetooth karnaylar</a>
+                </div>
+                <div class="sub-promo">
+                  <span><i class="fa-solid fa-fire"></i> Samsung Galaxy S25 — -7% chegirma!</span>
+                  <a href="#">Ko'rish →</a>
+                </div>
+              </div>
+
+              <div class="sub-panel" id="sub-laptops">
+                <h4><i class="fa-solid fa-laptop"></i> Kompyuter texnikasi</h4>
+                <div class="sub-links">
+                  <a href="#">Noutbuklar</a>
+                  <a href="#">Monitorlar</a>
+                  <a href="#">Klaviatura va sichqoncha</a>
+                  <a href="#">Kompyuter qismlari</a>
+                  <a href="#">Printerlar</a>
+                  <a href="#">Flesh xotira</a>
+                  <a href="#">Routerlar</a>
+                  <a href="#">Sumkalar</a>
+                </div>
+                <div class="sub-promo">
+                  <span><i class="fa-solid fa-laptop"></i> MacBook Air M4 — 11 699 000 so'm</span>
+                  <a href="#">Ko'rish →</a>
+                </div>
+              </div>
+
+              <div class="sub-panel" id="sub-home">
+                <h4><i class="fa-solid fa-house"></i> Maishiy texnika</h4>
+                <div class="sub-links">
+                  <a href="#">Kir yuvish mashinalari</a>
+                  <a href="#">Muzlatgichlar</a>
+                  <a href="#">Changyutgichlar</a>
+                  <a href="#">Multivarlar</a>
+                  <a href="#">Konditsionerlar</a>
+                  <a href="#">Ustki pechlar</a>
+                  <a href="#">Idish yuvish mashinalari</a>
+                  <a href="#">Ustiralar</a>
+                </div>
+                <div class="sub-promo">
+                  <span>🏷️ Maishiy texnikada -40% gacha!</span>
+                  <a href="#">Ko'rish →</a>
+                </div>
+              </div>
+
+              <div class="sub-panel" id="sub-tv">
+                <h4><i class="fa-solid fa-tv"></i> Televizorlar</h4>
+                <div class="sub-links">
+                  <a href="#">Smart TV</a>
+                  <a href="#">OLED televizorlar</a>
+                  <a href="#">QLED televizorlar</a>
+                  <a href="#">4K Ultra HD</a>
+                  <a href="#">32" va kichik</a>
+                  <a href="#">43" - 55"</a>
+                  <a href="#">65" va katta</a>
+                  <a href="#">Proektorlar</a>
+                </div>
+                <div class="sub-promo">
+                  <span><i class="fa-solid fa-tv"></i> Samsung 55" QLED — -15% chegirma</span>
+                  <a href="#">Ko'rish →</a>
+                </div>
+              </div>
+
+              <div class="sub-panel" id="sub-books">
+                <h4><i class="fa-solid fa-book"></i> Kitoblar</h4>
+                <div class="sub-links">
+                  <a href="#">Badiiy adabiyot</a>
+                  <a href="#">Biznes kitoblar</a>
+                  <a href="#">Psixologiya</a>
+                  <a href="#">Bolalar adabiyoti</a>
+                  <a href="#">O'quv adabiyoti</a>
+                  <a href="#">IT kitoblar</a>
+                  <a href="#">Diniy adabiyot</a>
+                  <a href="#">Xorijiy tillar</a>
+                </div>
+                <div class="sub-promo">
+                  <span>📖 500+ yangi kitob — 89 000 so'mdan</span>
+                  <a href="#">Ko'rish →</a>
+                </div>
+              </div>
+
+              <div class="sub-panel" id="sub-games">
+                <h4> <i class="fa-solid fa-gamepad"></i> O'yinchilar uchun</h4>
+                <div class="sub-links">
+                  <a href="#">PlayStation 5</a>
+                  <a href="#">Xbox Series</a>
+                  <a href="#">Nintendo Switch</a>
+                  <a href="#">O'yin kursilari</a>
+                  <a href="#">Gamepadlar</a>
+                  <a href="#">Gaming monitorlar</a>
+                  <a href="#">Gaming quloqchinlar</a>
+                  <a href="#">VR qurilmalari</a>
+                </div>
+              </div>
+
+              <div class="sub-panel" id="sub-beauty">
+                <h4>💄 Go'zallik va sog'liq</h4>
+                <div class="sub-links">
+                  <a href="#">Soch quritgichlar</a>
+                  <a href="#">Elektr ustiralar</a>
+                  <a href="#">Massaj qurilmalari</a>
+                  <a href="#">Tish cho'tkalari</a>
+                  <a href="#">Parfyumeriya</a>
+                  <a href="#">Terini parvarish</a>
+                </div>
+              </div>
+
+              <div class="sub-panel" id="sub-sport">
+                <h4>⚽ Sport va dam olish</h4>
+                <div class="sub-links">
+                  <a href="#">Fitnes uskunalari</a>
+                  <a href="#">Velosipedlar</a>
+                  <a href="#">Sport kiyimlari</a>
+                  <a href="#">Turistik uskunalar</a>
+                  <a href="#">Suzish uchun</a>
+                  <a href="#">Futbol</a>
+                </div>
+              </div>
+
+              <div class="sub-panel" id="sub-clothes">
+                <h4>👗 Kiyim va aksessuarlar</h4>
+                <div class="sub-links">
+                  <a href="#">Erkaklar kiyimi</a>
+                  <a href="#">Ayollar kiyimi</a>
+                  <a href="#">Bolalar kiyimi</a>
+                  <a href="#">Poyabzal</a>
+                  <a href="#">Sumkalar</a>
+                  <a href="#">Kamarlar</a>
+                </div>
+              </div>
+
+              <div class="sub-panel" id="sub-auto">
+                <h4>🚗 Avtotovarlar</h4>
+                <div class="sub-links">
+                  <a href="#">Video registratorlar</a>
+                  <a href="#">Anti-radarlar</a>
+                  <a href="#">Avto zaryadlovchilar</a>
+                  <a href="#">Navigatorlar</a>
+                  <a href="#">Avto karnaylar</a>
+                  <a href="#">Shinalar</a>
+                </div>
+              </div>
+
+              <div class="sub-panel" id="sub-furniture">
+                <h4>🛋️ Mebel</h4>
+                <div class="sub-links">
+                  <a href="#">Kreslo va divonlar</a>
+                  <a href="#">Stol va stullar</a>
+                  <a href="#">Yotoq jihozlari</a>
+                  <a href="#">Shkaflar</a>
+                  <a href="#">Bolalar mebellar</a>
+                  <a href="#">Ofis mebellar</a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="search-box">
+          <input type="text" id="search-input" placeholder="Поиск..." oninput="searchProducts(this.value)">
+          <button class="search-btn">Искать</button>
+        </div>
+
+        <div id="productsContainer" class="row g-4 mt-4">
+        </div>
+
+        <div id="noResults" class="text-center mt-5" style="display: none;">
+          <h4 class="text-muted">Hech narsa topilmadi 😔</h4>
+          <p class="text-muted">Boshqa so‘rov bilan qidirib ko‘ring</p>
+        </div>
+
+        <nav class="user-actions">
+          <div class="action-item">
+            <i class="fa-solid fa-scale-unbalanced"></i>
+            <span><a href="./ASAXIY/html/taqqoslash.html"></a>Сравнение</span>
+          </div>
+          <div class="action-item">
+            <i class="fa-solid fa-credit-card"></i>
+            <span></span><a href="./ASAXIY/html/to'lov.html"
+              style="text-decoration: none; color: inherit;">To'lov</a></span>
+          </div>
+          <div class="action-item">
+            <i class="fa-solid fa-truck"></i>
+            <span><a href="./ASAXIY/html/yetqazib-berish.html"></a>Отследить</span>
+          </div>
+
+          <div class="action-item badge-wrapper" id="cartBtnWrap">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="badge cart-badge" id="cartCount">0</span>
+            <span>Корзина</span>
+
+            <div class="cart-dropdown" id="cartDropdown">
+              <div id="mini-cart-items" class="mini-cart-items p-3"></div>
+
+              <div id="mini-cart-empty" class="text-center py-5 text-muted" style="display: none;">
+
+              </div>
+
+              <div class="cart-footer p-3 border-top">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="fw-bold fs-5">Jami:</span>
+                  <strong id="mini-total-sum" class="text-primary fs-5 fw-bold">0 сум</strong>
+                </div>
+
+                <div class="d-grid gap-2">
+                  <a href="/ASAXIY/html/cart.html" class="btn btn-primary btn-sm py-3 fw-bold">
+                    <i class="fas fa-credit-card me-2"></i> Оформить заказ
+                  </a>
+                  <button onclick="clearCart()" class="btn btn-outline-danger btn-sm py-3 fw-bold">
+                    <i class="fas fa-trash me-2"></i> Очистить корзину
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="action-item badge-wrapper">
+            <i class="fa-solid fa-heart"></i>
+            <span class="badge fav-count">0</span>
+            <a href="./ASAXIY/html/sevimlilar.html" style="color: inherit; text-decoration: none;">
+              Избранное
+            </a>
+          </div>
+
+
+          <div class="action-item">
+            <i class="fa-solid fa-globe"></i>
+            <span>O'zbekcha</span>
+          </div>
+          <div class="action-item">
+            <i class="fa-regular fa-user"></i>
+            <span><a href="./ASAXIY/html/"></a>Войти</span>
+          </div>
+        </nav>
+      </div>
+      <nav class="sub-nav">
+        <ul>
+          <li><a href="./ASAXIY/html/super-cena.html">Супер цена</a></li>
+          <li><a href="./ASAXIY/html/0-0-6.html">0-0-6</a></li>
+          <li><a href="./ASAXIY/html/havo-tozalagichlar.html">Воздухоочистители</a></li>
+          <li><a href="./ASAXIY/html/smartfonlar.html">Смартфоны</a></li>
+          <li><a href="./ASAXIY/html/maishiy-texnika.html">Бытовая техника</a></li>
+          <li><a href="./ASAXIY/html/kitoblar.html">Книги</a></li>
+          <li><a href="./ASAXIY/html/televizorlar.html">Телевизоры</a></li>
+          <li><a href="./ASAXIY/html/noutbuklar.html">Ноутбуки</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-section" id="fade-up">
+    <div class="container">
+      <div class="hero-inner">
+
+        <div class="slider-wrap">
+          <div class="slide active">
+            <img src="/ASAXIY/assets/images/asaxiy-0,0,6.webp" alt="0-0-6 aksiya">
+          </div>
+          <div class="slide">
+            <div class="slide-content-wrap slide-2-bg">
+              <img src="/ASAXIY/assets/images/asaxiy-1.million.webp" alt="1-million">
+            </div>
+          </div>
+          <div class="slide">
+            <div class="slide-content-wrap slide-3-bg">
+              <img src="/ASAXIY/assets/images/asaxiy-yangi.kitoblar.webp" alt="yangi-kitoblar">
+            </div>
+          </div>
+          <div class="slide">
+            <div class="slide-content-wrap slide-4-bg">
+              <img src="/ASAXIY/assets/images/asaxiy-perimium.webp" alt="premium">
+            </div>
+          </div>
+          <div class="slide">
+            <div class="slide-content-wrap slide-5-bg">
+              <img src="/ASAXIY/assets/images/asaxiy-50.kitob.webp" alt="50-kitob">
+            </div>
+          </div>
+          <div class="slide">
+            <div class="slide-content-wrap slide-5-bg">
+              <img src="/ASAXIY/assets/images/asaxiy-sim.kartalar.webp" alt="sim-kartalar">
+            </div>
+          </div>
+          <div class="slide">
+            <div class="slide-content-wrap slide-5-bg">
+              <img src="/ASAXIY/assets/images/asaxiy-Iphone17ProMax.webp" alt="17ProMax">
+            </div>
+          </div>
+          <div class="slide">
+            <div class="slide-content-wrap slide-5-bg">
+              <img src="/ASAXIY/assets/images/asaxiy-honorX9d.webp" alt="HonorX9d">
+            </div>
+          </div>
+          <div class="slide">
+            <div class="slide-content-wrap slide-5-bg">
+              <img src="/ASAXIY/assets/images/asaxiy-tom.soyerning.sarguzashtlari.webp"
+                alt="Tom.Soyerning.sarguzashtlari">
+            </div>
+          </div>
+          <button class="slider-arrow prev" type="button">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+          <button class="slider-arrow next" type="button">
+            <i class="fas fa-chevron-right"></i>
+          </button>
+
+        </div>
+
+        <div class="product-day-card">
+          <div class="badge-discount">-7%</div>
+          <img src="/ASAXIY/assets/images/samsung-galaxy-a56.webp" alt="Samsung Galaxy A56">
+          <div class="product-info">
+            <h3>Смартфон Samsung Galaxy A56 5G 8/128 Awesome Graphite</h3>
+            <div class="rating">★★★★☆ <span>(128)</span></div>
+            <div class="price-block">
+              <span class="old-price">4 859 000 сум</span>
+              <span class="current-price">4 539 000 сум</span>
+            </div>
+            <div class="installment">552 300 сум × 12 мес</div>
+            <button class="buy-one-click">Купить в один клик</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <section class="ramadan-carousel">
+
+      <div class="carousel-container">
+
+        <button class="nav-btn prev-btn-left" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+
+        <div class="carousel-track-container">
+
+          <a href="#" class="saxiy-ramazon">
+            <img src="/ASAXIY/assets/images/asaxiy-superSena-saxiy.ramazon.icon"
+              alt="asaxiy-saxiy.ramazon-icon or superSena-icon">
+          </a>
+
+          <div class="carousel-track" id="ramadanTrack">
+            <div class="product-card-mini">
+              <div class="discount-tag">38%</div>
+              <img src="/ASAXIY/assets/images/asaxiy-superSena.utik.webp" alt="Product">
+              <div class="card-info">
+                <span class="price">28 000 сум</span>
+                <span class="old-price">44 900 сум</span>
+                <p class="title">Жек Лондон: Мартин Иден</p>
+                <button class="date-btn">28.02.2026</button>
+              </div>
+            </div>
+            <div class="product-card-mini">
+              <div class="discount-tag">38%</div>
+              <img src="/ASAXIY/assets/images/asaxiy-superSena.AleksandrDyuma.webp" alt="Product">
+              <div class="card-info">
+                <span class="price">28 000 сум</span>
+                <span class="old-price">44 900 сум</span>
+                <p class="title">Жек Лондон: Мартин Иден</p>
+                <button class="date-btn">28.02.2026</button>
+              </div>
+            </div>
+            <div class="product-card-mini">
+              <div class="discount-tag">38%</div>
+              <img src="/ASAXIY/assets/images/asaxiy-superSena.antiRaadar.webp" alt="Product">
+              <div class="card-info">
+                <span class="price">28 000 сум</span>
+                <span class="old-price">44 900 сум</span>
+                <p class="title">Жек Лондон: Мартин Иден</p>
+                <button class="date-btn">28.02.2026</button>
+              </div>
+            </div>
+            <div class="product-card-mini">
+              <div class="discount-tag">38%</div>
+              <img src="/ASAXIY/assets/images/asaxiy-superSena.Djeyms Klir.webp" alt="Product">
+              <div class="card-info">
+                <span class="price">28 000 сум</span>
+                <span class="old-price">44 900 сум</span>
+                <p class="title">Жек Лондон: Мартин Иден</p>
+                <button class="date-btn">28.02.2026</button>
+              </div>
+            </div>
+            <div class="product-card-mini">
+              <div class="discount-tag">38%</div>
+              <img src="/ASAXIY/assets/images/asaxiy-supersena.fen.webp" alt="Product">
+              <div class="card-info">
+                <span class="price">28 000 сум</span>
+                <span class="old-price">44 900 сум</span>
+                <p class="title">Жек Лондон: Мартин Иден</p>
+                <button class="date-btn">28.02.2026</button>
+              </div>
+            </div>
+            <div class="product-card-mini">
+              <div class="discount-tag">38%</div>
+              <img src="/ASAXIY/assets/images/asaxiy-superSena.homoDeus.webp" alt="Product">
+              <div class="card-info">
+                <span class="price">28 000 сум</span>
+                <span class="old-price">44 900 сум</span>
+                <p class="title">Жек Лондон: Мартин Иден</p>
+                <button class="date-btn">28.02.2026</button>
+              </div>
+            </div>
+            <div class="product-card-mini">
+              <div class="discount-tag">38%</div>
+              <img src="/ASAXIY/assets/images/asaxiy-superSena.honorx6.webp" alt="Product">
+              <div class="card-info">
+                <span class="price">28 000 сум</span>
+                <span class="old-price">44 900 сум</span>
+                <p class="title">Жек Лондон: Мартин Иден</p>
+                <button class="date-btn">28.02.2026</button>
+              </div>
+            </div>
+            <div class="product-card-mini">
+              <div class="discount-tag">38%</div>
+              <img src="/ASAXIY/assets/images/asaxiy-superSena.honorx9.webp" alt="Product">
+              <div class="card-info">
+                <span class="price">28 000 сум</span>
+                <span class="old-price">44 900 сум</span>
+                <p class="title">Жек Лондон: Мартин Иден</p>
+                <button class="date-btn">28.02.2026</button>
+              </div>
+            </div>
+            <div class="product-card-mini">
+              <div class="discount-tag">38%</div>
+              <img src="/ASAXIY/assets/images/asaxiy-superSena.pliysos.magna.webp" alt="Product">
+              <div class="card-info">
+                <span class="price">28 000 сум</span>
+                <span class="old-price">44 900 сум</span>
+                <p class="title">Жек Лондон: Мартин Иден</p>
+                <button class="date-btn">28.02.2026</button>
+              </div>
+            </div>
+            <div class="product-card-mini">
+              <div class="discount-tag">38%</div>
+              <img src="/ASAXIY/assets/images/asaxiy-superSena.redmi15.webp" alt="Product">
+              <div class="card-info">
+                <span class="price">28 000 сум</span>
+                <span class="old-price">44 900 сум</span>
+                <p class="title">Жек Лондон: Мартин Иден</p>
+                <button class="date-btn">28.02.2026</button>
+              </div>
+            </div>
+            <div class="product-card-mini">
+              <div class="discount-tag">38%</div>
+              <img src="/ASAXIY/assets/images/asaxiy-superSena.Samsung.webp" alt="Product">
+              <div class="card-info">
+                <span class="price">28 000 сум</span>
+                <span class="old-price">44 900 сум</span>
+                <p class="title">Жек Лондон: Мартин Иден</p>
+                <button class="date-btn">28.02.2026</button>
+              </div>
+            </div>
+            <div class="product-card-mini">
+              <div class="discount-tag">38%</div>
+              <img src="/ASAXIY/assets/images/asaxiy-supersena.sborka.webp" alt="Product">
+              <div class="card-info">
+                <span class="price">28 000 сум</span>
+                <span class="old-price">44 900 сум</span>
+                <p class="title">Жек Лондон: Мартин Иден</p>
+                <button class="date-btn">28.02.2026</button>
+              </div>
+            </div>
+            <div class="product-card-mini">
+              <div class="discount-tag">38%</div>
+              <img src="/ASAXIY/assets/images/asaxiy-superSena.tefall.webp" alt="Product">
+              <div class="card-info">
+                <span class="price">28 000 сум</span>
+                <span class="old-price">44 900 сум</span>
+                <p class="title">Жек Лондон: Мартин Иден</p>
+                <button class="date-btn">28.02.2026</button>
+              </div>
+            </div>
+            <div class="product-card-mini">
+              <div class="discount-tag">38%</div>
+              <img src="/ASAXIY/assets/images/asaxiy-superSena.televizor.webp" alt="Product">
+              <div class="card-info">
+                <span class="price">28 000 сум</span>
+                <span class="old-price">44 900 сум</span>
+                <p class="title">Жек Лондон: Мартин Иден</p>
+                <button class="date-btn">28.02.2026</button>
+              </div>
+            </div>
+            <div class="product-card-mini">
+              <div class="discount-tag">38%</div>
+              <img src="/ASAXIY/assets/images/asaxiy-superSenaredmi13.webp" alt="Product">
+              <div class="card-info">
+                <span class="price">28 000 сум</span>
+                <span class="old-price">44 900 сум</span>
+                <p class="title">Жек Лондон: Мартин Иден</p>
+                <button class="date-btn">28.02.2026</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button class="nav-btn next-btn-right" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+
+      </div>
+
+    </section>
+  </div>
+
+
+  <div id="main-content">
+    <section class="category-slider-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Телефоны и гаджеты</h2>
+          <a href="#" class="view-all">Все товары</a>
+        </div>
+        <div class="swiper Телефоны_и_гаджетыsSwiper">
+          <div class="swiper-wrapper"></div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div id="main-content">
+    <section class="category-slider-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Рассрочка 0%!</h2>
+          <a href="#" class="view-all">Все товары</a>
+        </div>
+        <div class="swiper Рассрочка_0_процентовsSwiper">
+          <div class="swiper-wrapper"></div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div id="main-content">
+    <section class="category-slider-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>ХИТ ПРОДАЖ</h2>
+          <a href="#" class="view-all">Все товары</a>
+        </div>
+        <div class="swiper ХИТ_ПРОДАЖsSwiper">
+          <div class="swiper-wrapper"></div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div id="main-content">
+    <section class="category-slider-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Продукция Samsung</h2>
+          <a href="#" class="view-all">Все товары</a>
+        </div>
+        <div class="swiper Продукция_SamsungsSwiper">
+          <div class="swiper-wrapper"></div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div id="main-content">
+    <section class="category-slider-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Компьютерная техника</h2>
+          <a href="#" class="view-all">Все товары</a>
+        </div>
+        <div class="swiper Компьютерная_техникаsSwiper">
+          <div class="swiper-wrapper"></div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div id="main-content">
+    <section class="category-slider-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Топ товары</h2>
+          <a href="#" class="view-all">Все товары</a>
+        </div>
+        <div class="swiper Топ_товарыsSwiper">
+          <div class="swiper-wrapper"></div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="app-download-section">
+    <div class="container">
+      <div class="app-grid">
+        <div class="app-card market-card">
+          <div class="app-info">
+            <h2 class="app-title">Asaxiy Market</h2>
+            <p class="app-description">
+              Сканируйте QR-код и скачивайте приложение и совершайте покупки быстро и удобно
+            </p>
+            <div class="qr-code">
+              <img src="/ASAXIY/assets/svgs/asaxiy-market.qr.kode.svg" alt="QR Code Market">
+            </div>
+            <div class="store-buttons">
+              <a href="#"><img src="app-store.png" alt="App Store"></a>
+              <a href="#"><img src="google-play.png" alt="Google Play"></a>
+              <a href="#"><img src="app-gallery.png" alt="App Gallery"></a>
+            </div>
+          </div>
+          <div class="app-mockup">
+            <img src="/ASAXIY/assets/images/asaxiy-asaxiy.market.banner.img1.webp" alt="Asaxiy Market App">
+          </div>
+        </div>
+
+        <div class="app-card books-card">
+          <div class="app-info">
+            <h2 class="app-title">Asaxiy Books</h2>
+            <p class="app-description">
+              Скачайте приложение Asaxiy Books и покупайте книги легко и быстро.
+            </p>
+            <div class="qr-code">
+              <img src="/ASAXIY/assets/svgs/asaxiy-market.qr.kode1.svg" alt="QR Code Books">
+            </div>
+            <div class="store-buttons">
+              <a href="#"><img src="app-store.png" alt="App Store"></a>
+              <a href="#"><img src="google-play.png" alt="Google Play"></a>
+              <a href="#"><img src="app-gallery.png" alt="App Gallery"></a>
+            </div>
+          </div>
+          <div class="app-mockup">
+            <img src="/ASAXIY/assets/images/asaxiy-asaxiy.market.banner.img2.webp" alt="Asaxiy Books App">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="main-content">
+    <section class="category-slider-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Скидки</h2>
+          <a href="#" class="view-all">Все товары</a>
+        </div>
+        <div class="swiper СкидкиsSwiper">
+          <div class="swiper-wrapper"></div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div id="main-content">
+    <section class="category-slider-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Новинки</h2>
+          <a href="#" class="view-all">Все товары</a>
+        </div>
+        <div class="swiper НовинкиsSwiper">
+          <div class="swiper-wrapper"></div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+
+
+  <section class="about-section">
+    <div class="container">
+
+      <div class="brands-wrapper">
+        <div class="section-header">
+          <h3>Известные бренды</h3>
+          <a href="#" class="view-all">Все бренды</a>
+        </div>
+        <div class="brands-grid">
+          <div class="brand-item"><img src="hoffmann.png" alt="Hoffmann"></div>
+          <div class="brand-item"><img src="hollyland.png" alt="Hollyland"></div>
+          <div class="brand-item"><span>●●●</span></div>
+          <div class="brand-item"><span>●●●</span></div>
+          <div class="brand-item"><span>●●●</span></div>
+          <div class="brand-item"><span>●●●</span></div>
+          <div class="brand-item"><span>●●●</span></div>
+          <div class="brand-item"><span>●●●</span></div>
+        </div>
+      </div>
+
+      <div class="company-info-card">
+        <h1>О компании Asaxiy</h1>
+        <p class="description">
+          Главное преимущество нашей компании, которая занимается поставками бытовой техники и электроники в
+          Узбекистане — многолетний опыт работы и заслуженное доброе имя. С момента своего развития
+          интернет-магазин Asaxiy и его команда неустанно следит за тенденциями спроса потребительского рынка,
+          что дает нам возможность всегда быть в курсе самых последних технологий и инновационных решений.
+          Специалисты компании внимательно изучают желания наших клиентов, поэтому ресурс постоянно
+          обновляется качественными новинками, имеющими доступную стоимость.
+        </p>
+
+        <div class="accordion-list">
+          <div class="accordion-item">
+            <button class="accordion-header">
+              Принцип работы компании
+              <i class="fas fa-chevron-down"></i>
+            </button>
+          </div>
+          <div class="accordion-content">
+            <p>
+              Bu yerda kompaniyaning ishlash tamoyillari haqida batafsil ma'lumot bo'ladi.
+              Mijozlarga xizmat ko'rsatish va sifat nazorati biz uchun ustuvor vazifadir.
+            </p>
+          </div>
+        </div>
+
+        <div class="legal-info">
+          <p><strong>"Asaxiy Books" ООО</strong></p>
+          <p>Регистрация: 646439</p>
+          <p>ИНН: 305829008</p>
+          <p>Директор: Allayev Firuz Abdunasimovich</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="main-footer">
+    <div class="container">
+      <div class="features-banner">
+        <div class="feature-item">
+          <div class="feature-icon"><img src="icon1.png" alt=""></div>
+          <div class="feature-text">
+            <h4>Больше не нужно ходить на базар</h4>
+            <p>У нас выгодные цены и доставка до дома</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon"><img src="icon2.png" alt=""></div>
+          <div class="feature-text">
+            <h4>Быстрая доставка</h4>
+            <p>Наш сервис удивит вас</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon"><img src="icon3.png" alt=""></div>
+          <div class="feature-text">
+            <h4>Удобства для вас</h4>
+            <p>Быстрое оформление и гарантия на возврат</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon"><img src="icon4.png" alt=""></div>
+          <div class="feature-text">
+            <h4>Рассрочка</h4>
+            <p>Без предоплаты на 3, 6 или 12 месяцев</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-links-grid">
+        <div class="footer-col">
+          <h5>Об Asaxiy</h5>
+          <ul>
+            <li><a href="#">О нас</a></li>
+            <li><a href="#">Карьера в Asaxiy</a></li>
+            <li><a href="#">Лицензии и сертификаты</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Покупателям</h5>
+          <ul>
+            <li><a href="#">Часто задаваемые вопросы</a></li>
+            <li><a href="#">Статус «El-yurt ishonchi»</a></li>
+            <li><a href="#">Публичная оферта</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Доставка и магазины</h5>
+          <div class="store-buttons-vertical">
+            <a href="#" class="store-btn"><i class="fas fa-store"></i> Наши магазины <i
+                class="fas fa-chevron-right"></i></a>
+            <a href="#" class="store-btn"><i class="fas fa-map-marker-alt"></i> Пункты выдачи <i
+                class="fas fa-chevron-right"></i></a>
+            <a href="#" class="store-btn"><i class="fas fa-truck"></i> Доставка <i class="fas fa-chevron-right"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Для связи</h5>
+          <div class="contact-info">
+            <a href="tel:+998712000105"><strong>+998 71 200 01 05</strong></a>
+            <a href="mailto:info@asaxiy.uz">info@asaxiy.uz</a>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-telegram"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <hr>
+
+      <div class="footer-bottom">
+        <div class="payment-methods">
+          <img src="uzcard.png" alt="Uzcard">
+          <img src="/ASAXIY/assets/svgs/asaxiy.payme.logo.svg" alt="Payme">
+          <img src="humo.png" alt="Humo">
+          <img src="click.png" alt="Click">
+          <img src="humo.png" alt="Humo">
+          <img src="/ASAXIY/assets/svgs/asaxiy.uzum.logo.svg" alt="Uzum">
+          <img src="click.png" alt="Xazna">
+        </div>
+        <p class="copyright">2015 – 2026 Интернет-магазин asaxiy.uz: Бытовая техника и др. Все права защищены.
+        </p>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.0.0/js/all.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./ASAXIY/js/script.js">
+    </script>
+
+
+
+
+
+    <!-- <div id="offline-modal" class="offline-wrapper">
+				<div class="offline-card">
+					<div class="offline-icon">
+						<i class="ri-wifi-off-line"></i>
+					</div>
+					<div class="offline-content">
+						<h3>Internet bilan aloqa yo'q</h3>
+						<p>Siz hozir oflayn holatdasiz. Iltimos, tarmoq ulanishini tekshiring.</p>
+						<button onclick="window.location.reload()" class="retry-btn">
+							<i class="ri-refresh-line"></i> Qayta tekshirish
+						</button>
+					</div>
+				</div>
+			</div> -->
+
+
+</body>
+
+</html>
